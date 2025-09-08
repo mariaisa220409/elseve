@@ -1,0 +1,35 @@
+body {
+    background-color: #f5f5f5;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #e75480;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffe6f0;
+}
+
+th, td {
+    border: 1px solid #e75480;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f7b6c8;
+    color: #000;
+    font-weight: bold;
+}
+
+tr:nth-child {
+    background-color: #fce4ec;
+}
